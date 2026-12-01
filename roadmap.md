@@ -1,5 +1,12 @@
 # Roadmap
 
+## Current request — Numerology wording
+- [ ] Replace public-site astrology wording with numerology, including the combined service label.
+
+## Current request — AI readings and booking calendar
+- [ ] Deliver signed-in users two free AI questions, saved multiple readings, and plan purchase gating.
+- [ ] Connect slot availability and confirmed bookings to the user's Google Calendar.
+
 ## Admin panel — done
 - [x] Login (astratarot24@gmail.com), dashboard, editor with formatting + image upload, scheduling, analytics
 - [x] Public blog listing + /blog/$slug articles reading from the database, view tracking
